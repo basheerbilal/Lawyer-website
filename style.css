@@ -1,0 +1,157 @@
+/* --- GLOBAL SETTINGS (Black Background, Gold Text) --- */
+body {
+    font-family: 'Times New Roman', Times, serif; /* Lawyer wala font */
+    margin: 0;
+    padding: 0;
+    background-color: #000000; /* PITCH BLACK */
+    color: #c5a059; /* CLASSY GOLD */
+}
+
+a { 
+    text-decoration: none; 
+    color: #c5a059; 
+    transition: 0.3s;
+}
+
+a:hover { color: #fff; } /* Hover par white hoga */
+
+/* --- SIDEBAR (Darker Black with Gold Border) --- */
+.sidebar {
+    width: 250px;
+    background-color: #111; /* Thoda sa light black taake alag lage */
+    border-right: 1px solid #c5a059; /* Gold Line */
+    height: 100vh;
+    padding: 20px;
+    position: fixed;
+}
+
+.sidebar h2 {
+    color: #fff;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 2px solid #c5a059;
+    padding-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: #c5a059;
+    padding: 15px;
+    margin-bottom: 5px;
+    border: 1px solid transparent;
+}
+
+.sidebar a:hover {
+    background-color: #c5a059; /* Gold Background */
+    color: #000; /* Black Text */
+    border: 1px solid #c5a059;
+    font-weight: bold;
+}
+
+/* --- MAIN CONTENT --- */
+.content {
+    margin-left: 290px;
+    padding: 40px;
+    width: calc(100% - 350px);
+}
+
+h1, h2, h3 { 
+    color: #fff; /* Headings White achi lagengi */
+    border-bottom: 2px solid #c5a059; 
+    display: inline-block; 
+    padding-bottom: 10px; 
+}
+
+/* --- TABLES (Dark & Gold) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #111; /* Table Black */
+    border: 1px solid #c5a059;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #c5a059; /* Header Gold */
+    color: #000; /* Text Black */
+    padding: 15px;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+td { 
+    padding: 15px; 
+    border-bottom: 1px solid #333; 
+    color: #fff; /* Data White */
+}
+
+tr:hover { background-color: #222; }
+
+/* --- BUTTONS (Gold & Black) --- */
+.btn {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid #c5a059;
+    text-transform: uppercase;
+}
+
+.btn-add { 
+    background-color: #c5a059; 
+    color: #000; 
+    float: right; 
+}
+.btn-add:hover { background-color: #fff; color: #000; }
+
+.btn-edit { background-color: transparent; color: #c5a059; }
+.btn-edit:hover { background-color: #c5a059; color: #000; }
+
+.btn-delete { background-color: #300; color: red; border-color: red; }
+.btn-delete:hover { background-color: red; color: white; }
+
+/* --- SEARCH BAR --- */
+.search-box input {
+    padding: 12px;
+    width: 300px;
+    background: #111;
+    border: 1px solid #c5a059;
+    color: #fff;
+}
+.search-box button {
+    padding: 12px 20px;
+    background-color: #c5a059;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* --- LOGIN / REGISTER BOX --- */
+.login-container {
+    background: #111; /* Dark Box */
+    width: 400px;
+    margin: 80px auto;
+    padding: 40px;
+    border: 2px solid #c5a059; /* Gold Border */
+    box-shadow: 0 0 20px rgba(197, 160, 89, 0.2); /* Gold Glow */
+    text-align: center;
+}
+
+.login-container h2 {
+    color: #c5a059;
+    border-bottom: 1px solid #333;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #333;
+    background: #000;
+    color: #fff;
+}
+
+

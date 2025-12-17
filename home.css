@@ -1,0 +1,66 @@
+/* ====== Top Bar ====== */
+.top-bar {
+  background-color: #000;
+  color: #fff;
+  font-size: 14px;
+}
+
+.top-bar a {
+  color: #d4af37; /* gold accent */
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+.top-bar a:hover {
+  color: #fff;
+}
+
+/* ====== Navbar ====== */
+.navbar {
+  background-color: #111 !important;
+  border-bottom: 2px solid #d4af37;
+}
+
+.navbar-brand {
+  color: #d4af37 !important;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin: 0 8px;
+  transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #d4af37 !important;
+}
+
+.dropdown-menu {
+  background-color: #222;
+  border: 1px solid #d4af37;
+}
+
+.dropdown-item {
+  color: #fff;
+}
+
+.dropdown-item:hover {
+  background-color: #d4af37;
+  color: #000;
+}
+
+.btn-danger {
+  background-color: #d4145a;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #b3124a;
+}
+
+

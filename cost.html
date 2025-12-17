@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumer Rights Success</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #000; /* black background */
+            color: #fff; /* default paragraph text white */
+        }
+        header {
+            background-color: #1a1a1a; /* dark header */
+            color: #FFD700; /* golden header text */
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 2px solid #FFD700;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .section {
+            background-color: #1a1a1a; /* dark cards */
+            padding: 30px 35px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(255,215,0,0.2); /* golden shadow */
+        }
+        .section h2 {
+            color: #FFD700; /* golden headings */
+            border-bottom: 2px solid #FFD700;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        .section p, .section li {
+            color: #fff; /* paragraph and list text white */
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin-top: 15px;
+            background-color: #FFD700; /* golden button */
+            color: #000; /* black text on button */
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .btn:hover {
+            background-color: #e6c200;
+            color: #fff;
+        }
+        footer {
+            text-align: center;
+            padding: 25px 0;
+            background-color: #1a1a1a;
+            border-top: 2px solid #FFD700;
+            margin-top: 40px;
+            color: #FFD700;
+        }
+        ul li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Consumer Rights Success</h1>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>Overview</h2>
+            <p>This major consumer rights victory ensures transparency, fairness, and accountability for businesses nationwide. The ruling strengthens protections for individuals, establishing clear legal standards for corporate behavior.</p>
+            <p>The case highlights the importance of legal advocacy in safeguarding consumer interests and sets a precedent that companies must operate with honesty and integrity. Neglecting consumer rights now carries real legal and financial consequences.</p>
+            <p>Beyond the ruling, the case has encouraged businesses to improve practices, adopt transparent policies, and engage openly with consumers, ensuring long-term trust and compliance.</p>
+        </div>
+
+        <div class="section">
+            <h2>Details</h2>
+            <ul>
+                <li><strong>Date of Ruling:</strong> November 20, 2025</li>
+                <li><strong>Parties Involved:</strong> Consumers vs major corporations</li>
+                <li><strong>Legal Counsel:</strong> Leading consumer protection lawyers and advocacy groups</li>
+                <li><strong>Significance:</strong> Strengthens nationwide consumer protections and sets standards for fair business practices</li>
+                <li><strong>Scope of Impact:</strong> Affects millions of consumers across multiple industries</li>
+                <li><strong>Future Implications:</strong> Expected to influence corporate policies, regulatory frameworks, and future consumer rights cases</li>
+            </ul>
+            <button class="btn" onclick="showMore()">Read More</button>
+            <p id="moreInfo" style="display:none; margin-top:15px;">
+                The ruling also mandates greater transparency in billing, advertising, and product information. Experts predict this case will serve as a key reference in consumer law education and inspire stronger ethical standards across industries.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Impact</h2>
+            <p>The ruling has widespread effects on both consumers and businesses. Companies are now proactively reviewing policies to ensure fairness, while advocacy groups celebrate a major win for public rights. Legal analysts consider it a milestone in consumer protection law.</p>
+            <p>Consumers now have stronger protections and greater confidence in corporate accountability. Public awareness around transparency and ethical business practices has increased, shaping a culture of trust and responsibility in the marketplace.</p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Consumer Insights. All Rights Reserved.
+    </footer>
+
+    <script>
+        function showMore() {
+            const info = document.getElementById('moreInfo');
+            if(info.style.display === "none") {
+                info.style.display = "block";
+            } else {
+                info.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
+
